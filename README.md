@@ -4,8 +4,8 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Turning+raw+data+into+clear+decisions;Churn+prediction+%26+sales+forecasting;Building+RAG+assistants+with+LangChain" alt="Turning data into decisions, forecasting sales, building RAG assistants" />
 
-[![Email](https://img.shields.io/badge/Email-161B22?style=for-the-badge&logo=gmail&logoColor=58A6FF)](mailto:raffiacs17@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-161B22?style=for-the-badge)](https://www.linkedin.com/in/YOUR-LINKEDIN)
+[![Email](https://img.shields.io/badge/Email-161B22?style=for-the-badge&logo=gmail&logoColor=58A6FF)](mailto:raffiapervaiz85@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-161B22?style=for-the-badge)](https://www.linkedin.com/in/https://www.linkedin.com/in/raffia-pervaiz-880268349?utm_source=share_via&utm_content=profile&utm_medium=member_android)
 [![GitHub](https://img.shields.io/badge/Projects-161B22?style=for-the-badge&logo=github&logoColor=58A6FF)](https://github.com/Raffia-T17?tab=repositories)
 
 </div>
